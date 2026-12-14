@@ -1,0 +1,91 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "display-p3:1.00000,0.36000,0.62000,1.00000",
+      "display-p3:0.30000,0.16000,0.86000,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Crust",
+      "layers": [
+        {
+          "image-name": "LatticeOver.svg",
+          "name": "LatticeOver",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.6
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.15
+      },
+      "specular": true
+    },
+    {
+      "name": "Weave",
+      "layers": [
+        {
+          "image-name": "LatticeUnder.svg",
+          "name": "LatticeUnder",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.6
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.15
+      },
+      "specular": true
+    },
+    {
+      "name": "Filling",
+      "layers": [
+        {
+          "image-name": "Filling.svg",
+          "name": "Filling",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.2
+      },
+      "specular": true
+    },
+    {
+      "name": "Dish",
+      "layers": [
+        {
+          "image-name": "Dish.svg",
+          "name": "Dish",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.45
+      },
+      "specular": true
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

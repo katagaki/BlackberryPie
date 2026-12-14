@@ -1,0 +1,398 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19D4BF5A4C575DAB06636AD1 /* PieViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CC40B632C0E8150D2E5FBCC /* PieViewController.swift */; };
+		28EDE1FEF29D566D3D17339A /* BlackberryPie.usdz in Resources */ = {isa = PBXBuildFile; fileRef = B7DEDEA5A8311E812C61C011 /* BlackberryPie.usdz */; };
+		2BEF1A6099B347AB8A82FBD4 /* Steam.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1112869C794F175766DBC663 /* Steam.swift */; };
+		32BEA09B442A22F53F2328B7 /* PieWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E5F235DEE4E899644F3205 /* PieWindowController.swift */; };
+		417EDEFA7F44D6E0770AC526 /* SliceShow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8633088A34EAB5A3A1FC8C9B /* SliceShow.swift */; };
+		49367803F52C5228EA83101A /* PieScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D91FF69BFA9673DB457303 /* PieScene.swift */; };
+		9FCE288069946AA5F37EDD28 /* SliceShow.json in Resources */ = {isa = PBXBuildFile; fileRef = 3BC76B676F079AAC43395C34 /* SliceShow.json */; };
+		B12E61A86AB9E440D5589A3B /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73490B8F351F3ECFD1DE6DD /* main.swift */; };
+		CDC8343B60136D3FBABFCFD1 /* BlackberryPieSliced.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AF0E54B605AAC12F796BE9BF /* BlackberryPieSliced.usdz */; };
+		D1E318D4C43F30879F07BE50 /* SliceShow.bin in Resources */ = {isa = PBXBuildFile; fileRef = 8634C2EA3CADA9FDB026E286 /* SliceShow.bin */; };
+		D65CB818918F8E66337D00DF /* MainMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 371CF1A4A739D2BB1149EB06 /* MainMenuBuilder.swift */; };
+		D7D4ACFB45828FB7AEDB2FC4 /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A46002103496FBBF378D4BD /* Studio.swift */; };
+		E756CEFA6C4550DD6BB60273 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 53B2F7A4DF56A6B21C9273CD /* AppIcon.icon */; };
+		EE1077D907FA00E18B256C64 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B545C27C7F4CB39CB8704F06 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1112869C794F175766DBC663 /* Steam.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Steam.swift; sourceTree = "<group>"; };
+		1A46002103496FBBF378D4BD /* Studio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Studio.swift; sourceTree = "<group>"; };
+		254C397BAA42D720BC625A42 /* Slice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Slice.swift; sourceTree = "<group>"; };
+		2CC40B632C0E8150D2E5FBCC /* PieViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PieViewController.swift; sourceTree = "<group>"; };
+		371CF1A4A739D2BB1149EB06 /* MainMenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuBuilder.swift; sourceTree = "<group>"; };
+		3BC76B676F079AAC43395C34 /* SliceShow.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SliceShow.json; sourceTree = "<group>"; };
+		53B2F7A4DF56A6B21C9273CD /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		6E9525672ED31F9C7F071038 /* Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core.swift; sourceTree = "<group>"; };
+		85D91FF69BFA9673DB457303 /* PieScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PieScene.swift; sourceTree = "<group>"; };
+		8633088A34EAB5A3A1FC8C9B /* SliceShow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SliceShow.swift; sourceTree = "<group>"; };
+		8634C2EA3CADA9FDB026E286 /* SliceShow.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = SliceShow.bin; sourceTree = "<group>"; };
+		A4E5F235DEE4E899644F3205 /* PieWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PieWindowController.swift; sourceTree = "<group>"; };
+		A73490B8F351F3ECFD1DE6DD /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		ACB55D4C15B1CBCA94C513E1 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		AF0E54B605AAC12F796BE9BF /* BlackberryPieSliced.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = BlackberryPieSliced.usdz; sourceTree = "<group>"; };
+		B545C27C7F4CB39CB8704F06 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B7DEDEA5A8311E812C61C011 /* BlackberryPie.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = BlackberryPie.usdz; sourceTree = "<group>"; };
+		C3E0D568EC5B787D94BA59B1 /* build-model.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "build-model.sh"; sourceTree = "<group>"; };
+		D1921762B93074FA3BF56506 /* Pie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pie.swift; sourceTree = "<group>"; };
+		E8C425285AF809A1D1860149 /* BlackberryPie.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlackberryPie.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00E3C373E26F669EFAD1A559 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B7DEDEA5A8311E812C61C011 /* BlackberryPie.usdz */,
+				AF0E54B605AAC12F796BE9BF /* BlackberryPieSliced.usdz */,
+				8634C2EA3CADA9FDB026E286 /* SliceShow.bin */,
+				3BC76B676F079AAC43395C34 /* SliceShow.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		14759BE86762C2CAEC40BA31 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				B545C27C7F4CB39CB8704F06 /* AppDelegate.swift */,
+				53B2F7A4DF56A6B21C9273CD /* AppIcon.icon */,
+				A73490B8F351F3ECFD1DE6DD /* main.swift */,
+				371CF1A4A739D2BB1149EB06 /* MainMenuBuilder.swift */,
+				85D91FF69BFA9673DB457303 /* PieScene.swift */,
+				2CC40B632C0E8150D2E5FBCC /* PieViewController.swift */,
+				A4E5F235DEE4E899644F3205 /* PieWindowController.swift */,
+				8633088A34EAB5A3A1FC8C9B /* SliceShow.swift */,
+				1112869C794F175766DBC663 /* Steam.swift */,
+				1A46002103496FBBF378D4BD /* Studio.swift */,
+				00E3C373E26F669EFAD1A559 /* Resources */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		22FCD1C6B2BA0E31A09CB659 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E8C425285AF809A1D1860149 /* BlackberryPie.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		32C7A8571D85EACF34222348 /* PieForge */ = {
+			isa = PBXGroup;
+			children = (
+				6E9525672ED31F9C7F071038 /* Core.swift */,
+				ACB55D4C15B1CBCA94C513E1 /* main.swift */,
+				D1921762B93074FA3BF56506 /* Pie.swift */,
+				254C397BAA42D720BC625A42 /* Slice.swift */,
+			);
+			path = PieForge;
+			sourceTree = "<group>";
+		};
+		87462537222CD955EAD4890C = {
+			isa = PBXGroup;
+			children = (
+				14759BE86762C2CAEC40BA31 /* Mac */,
+				9224766A918D2A1FE3B26401 /* Tools */,
+				22FCD1C6B2BA0E31A09CB659 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9224766A918D2A1FE3B26401 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				C3E0D568EC5B787D94BA59B1 /* build-model.sh */,
+				32C7A8571D85EACF34222348 /* PieForge */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1A7F2865755876CB3B69DA8 /* BlackberryPie */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9DC8F9C96E34BC90E6459CFE /* Build configuration list for PBXNativeTarget "BlackberryPie" */;
+			buildPhases = (
+				0C87B0335553E239D055D8AD /* Sources */,
+				6A4CAF1C97FB23ACE156E743 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlackberryPie;
+			packageProductDependencies = (
+			);
+			productName = BlackberryPie;
+			productReference = E8C425285AF809A1D1860149 /* BlackberryPie.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6D307855D645FB708EF3E169 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1A7F2865755876CB3B69DA8 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 02FA20FDAF8F8D7DF4217544 /* Build configuration list for PBXProject "BlackberryPie" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 87462537222CD955EAD4890C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 22FCD1C6B2BA0E31A09CB659 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1A7F2865755876CB3B69DA8 /* BlackberryPie */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A4CAF1C97FB23ACE156E743 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E756CEFA6C4550DD6BB60273 /* AppIcon.icon in Resources */,
+				28EDE1FEF29D566D3D17339A /* BlackberryPie.usdz in Resources */,
+				CDC8343B60136D3FBABFCFD1 /* BlackberryPieSliced.usdz in Resources */,
+				D1E318D4C43F30879F07BE50 /* SliceShow.bin in Resources */,
+				9FCE288069946AA5F37EDD28 /* SliceShow.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0C87B0335553E239D055D8AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE1077D907FA00E18B256C64 /* AppDelegate.swift in Sources */,
+				D65CB818918F8E66337D00DF /* MainMenuBuilder.swift in Sources */,
+				49367803F52C5228EA83101A /* PieScene.swift in Sources */,
+				19D4BF5A4C575DAB06636AD1 /* PieViewController.swift in Sources */,
+				32BEA09B442A22F53F2328B7 /* PieWindowController.swift in Sources */,
+				417EDEFA7F44D6E0770AC526 /* SliceShow.swift in Sources */,
+				2BEF1A6099B347AB8A82FBD4 /* Steam.swift in Sources */,
+				D7D4ACFB45828FB7AEDB2FC4 /* Studio.swift in Sources */,
+				B12E61A86AB9E440D5589A3B /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D2C48C98CA444EFA4B923E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		17E27B1A23529DE0D1FCFA14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5C3C74E50A7947141C86683F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Blackberry Pie";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yorigami.BlackberryPie;
+				PRODUCT_NAME = "Blackberry Pie";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BF68EF27B8ABFEEE1231FDBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Blackberry Pie";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yorigami.BlackberryPie;
+				PRODUCT_NAME = "Blackberry Pie";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		02FA20FDAF8F8D7DF4217544 /* Build configuration list for PBXProject "BlackberryPie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17E27B1A23529DE0D1FCFA14 /* Debug */,
+				0D2C48C98CA444EFA4B923E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9DC8F9C96E34BC90E6459CFE /* Build configuration list for PBXNativeTarget "BlackberryPie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF68EF27B8ABFEEE1231FDBB /* Debug */,
+				5C3C74E50A7947141C86683F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6D307855D645FB708EF3E169 /* Project object */;
+}
